@@ -1,0 +1,844 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>驯龙高手二_驯龙高手二剧情解析_驯龙高手二角色介绍</title>
+<meta name="description" content="驯龙高手二深度专题：剧情解析、角色介绍、龙族设定、幕后制作与观影指南，带你读懂这段人与龙并肩飞行的成长故事。">
+<meta name="keywords" content="驯龙高手二,驯龙高手二剧情,驯龙高手二角色,驯龙高手二影评,驯龙高手二设定">
+<meta name="robots" content="index,follow">
+<meta property="og:title" content="驯龙高手二_驯龙高手二剧情解析_驯龙高手二角色介绍">
+<meta property="og:description" content="从剧情、角色到龙族设定与幕后制作，系统读懂驯龙高手二。">
+<meta property="og:type" content="website">
+<link rel="preconnect" href="https://images.unsplash.com">
+<style>
+:root{
+  --brand:#0f6e6a;
+  --brand-dark:#0a4a47;
+  --brand-light:#19a39c;
+  --accent:#f2a33c;
+  --accent-dark:#c97d1a;
+  --ink:#16232b;
+  --ink-soft:#46586a;
+  --line:#d8e3e6;
+  --bg:#f4f8f8;
+  --card:#ffffff;
+  --radius:16px;
+  --shadow:0 8px 26px rgba(10,74,71,.10);
+  --shadow-lg:0 18px 44px rgba(10,74,71,.18);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.8;
+  font-size:1rem;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand-dark);text-decoration:none}
+a:hover{color:var(--brand-light)}
+:focus-visible{outline:3px solid var(--accent);outline-offset:3px;border-radius:6px}
+.skip{position:absolute;left:-9999px;top:0;background:var(--brand-dark);color:#fff;padding:.6rem 1rem;z-index:99}
+.skip:focus{left:1rem;top:1rem}
+
+/* ---------- Header ---------- */
+.site-header{
+  position:sticky;top:0;z-index:50;
+  background:rgba(244,248,248,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{
+  max-width:1200px;margin:0 auto;padding:.7rem 1.2rem;
+  display:flex;align-items:center;gap:1rem;justify-content:space-between;
+}
+.logo{
+  display:flex;align-items:center;gap:.55rem;
+  font-size:1.22rem;font-weight:800;letter-spacing:.02em;color:var(--brand-dark);
+}
+.logo .mark{
+  width:2.1rem;height:2.1rem;border-radius:50%;
+  background:linear-gradient(135deg,var(--brand-light),var(--brand-dark));
+  display:grid;place-items:center;color:#fff;font-size:.78rem;font-weight:700;
+  box-shadow:0 4px 10px rgba(15,110,106,.35);
+}
+.nav-toggle{
+  display:none;background:var(--brand);color:#fff;border:0;border-radius:10px;
+  padding:.5rem .8rem;font-size:.95rem;cursor:pointer;
+}
+.nav{display:flex;gap:.2rem;flex-wrap:wrap}
+.nav a{
+  padding:.45rem .8rem;border-radius:999px;font-size:.95rem;color:var(--ink-soft);
+  transition:background .2s,color .2s;
+}
+.nav a:hover,.nav a:focus-visible{background:#e2f1f0;color:var(--brand-dark)}
+.nav a.active{background:var(--brand);color:#fff}
+
+/* ---------- Hero ---------- */
+.hero{
+  position:relative;overflow:hidden;
+  background:linear-gradient(140deg,#0a4a47 0%,#0f6e6a 45%,#14837e 100%);
+  color:#fff;
+}
+.hero::after{
+  content:"";position:absolute;inset:0;
+  background:radial-gradient(circle at 78% 22%,rgba(242,163,60,.28),transparent 55%),
+             radial-gradient(circle at 10% 85%,rgba(25,163,156,.35),transparent 50%);
+  pointer-events:none;
+}
+.hero-inner{
+  position:relative;z-index:1;
+  max-width:1200px;margin:0 auto;padding:3.6rem 1.2rem 3rem;
+  display:grid;grid-template-columns:1.15fr .85fr;gap:2.2rem;align-items:center;
+}
+.hero-tag{
+  display:inline-block;background:rgba(242,163,60,.2);border:1px solid rgba(242,163,60,.6);
+  color:#ffd79a;padding:.25rem .85rem;border-radius:999px;font-size:.82rem;margin-bottom:1rem;
+}
+.hero h1{
+  font-size:clamp(1.85rem,4.2vw,2.9rem);line-height:1.3;margin:0 0 1rem;
+  letter-spacing:.01em;
+}
+.hero h1 em{color:#ffcf8a;font-style:normal}
+.hero p{margin:0 0 1.4rem;color:#d9efee;font-size:1.02rem;max-width:36rem}
+.hero-actions{display:flex;gap:.7rem;flex-wrap:wrap;margin-bottom:1.6rem}
+.btn{
+  display:inline-flex;align-items:center;gap:.4rem;border-radius:999px;
+  padding:.65rem 1.35rem;font-size:.96rem;font-weight:600;cursor:pointer;
+  border:1px solid transparent;transition:transform .18s,box-shadow .18s,background .2s;
+}
+.btn-primary{background:var(--accent);color:#3a2400}
+.btn-primary:hover{background:#ffb950;transform:translateY(-2px);box-shadow:0 10px 22px rgba(0,0,0,.22)}
+.btn-ghost{background:rgba(255,255,255,.12);color:#fff;border-color:rgba(255,255,255,.45)}
+.btn-ghost:hover{background:rgba(255,255,255,.22);transform:translateY(-2px)}
+.hero-stats{display:flex;gap:1.8rem;flex-wrap:wrap}
+.hero-stats div strong{display:block;font-size:1.5rem;color:#ffcf8a;line-height:1.3}
+.hero-stats div span{font-size:.85rem;color:#bfe3e1}
+.hero-figure{
+  border-radius:22px;overflow:hidden;box-shadow:var(--shadow-lg);
+  border:1px solid rgba(255,255,255,.25);transform:rotate(-1.2deg);
+}
+.hero-figure img{aspect-ratio:4/3;object-fit:cover}
+
+/* ---------- Sections ---------- */
+main{display:block}
+.section{max-width:1200px;margin:0 auto;padding:3.4rem 1.2rem}
+.section-head{margin-bottom:1.8rem;max-width:52rem}
+.section-kicker{
+  color:var(--brand-light);font-weight:700;font-size:.85rem;letter-spacing:.14em;
+  text-transform:uppercase;margin:0 0 .4rem;
+}
+.section-head h2{
+  font-size:clamp(1.4rem,2.6vw,2rem);margin:0 0 .6rem;line-height:1.35;
+  color:var(--brand-dark);
+}
+.section-head p{margin:0;color:var(--ink-soft)}
+
+/* Intro */
+.intro-grid{display:grid;grid-template-columns:1.4fr 1fr;gap:2rem;align-items:start}
+.prose p{margin:0 0 1rem;color:#2b3d4a}
+.prose strong{color:var(--brand-dark)}
+.aside-card{
+  background:var(--card);border-radius:var(--radius);padding:1.4rem;
+  box-shadow:var(--shadow);border:1px solid var(--line);
+}
+.aside-card h3{margin-top:0;font-size:1.05rem;color:var(--brand-dark)}
+.fact-list{list-style:none;padding:0;margin:0}
+.fact-list li{
+  display:flex;justify-content:space-between;gap:1rem;
+  padding:.55rem 0;border-bottom:1px dashed var(--line);font-size:.93rem;
+}
+.fact-list li:last-child{border-bottom:0}
+.fact-list span:first-child{color:var(--ink-soft)}
+
+/* Plot timeline */
+.timeline{position:relative;margin:0;padding:0 0 0 1.4rem;list-style:none}
+.timeline::before{
+  content:"";position:absolute;left:.42rem;top:.4rem;bottom:.4rem;width:2px;
+  background:linear-gradient(var(--brand-light),var(--brand));
+}
+.timeline li{position:relative;padding:0 0 1.5rem 1.2rem}
+.timeline li::before{
+  content:"";position:absolute;left:-.28rem;top:.55rem;width:.7rem;height:.7rem;
+  border-radius:50%;background:var(--accent);box-shadow:0 0 0 3px rgba(242,163,60,.22);
+}
+.timeline h3{margin:0 0 .35rem;font-size:1.05rem;color:var(--brand-dark)}
+.timeline p{margin:0;color:var(--ink-soft);font-size:.96rem}
+
+/* Characters */
+.char-filter{display:flex;gap:.5rem;flex-wrap:wrap;margin-bottom:1.4rem}
+.chip{
+  border:1px solid var(--line);background:#fff;color:var(--ink-soft);
+  border-radius:999px;padding:.35rem .95rem;font-size:.88rem;cursor:pointer;
+  transition:all .2s;
+}
+.chip:hover{border-color:var(--brand-light);color:var(--brand-dark)}
+.chip.active{background:var(--brand);border-color:var(--brand);color:#fff}
+.char-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:1.2rem}
+.char-card{
+  background:var(--card);border-radius:var(--radius);overflow:hidden;
+  border:1px solid var(--line);box-shadow:0 4px 14px rgba(15,110,106,.07);
+  transition:transform .22s,box-shadow .22s;display:flex;flex-direction:column;
+}
+.char-card:hover{transform:translateY(-5px);box-shadow:var(--shadow-lg)}
+.char-card .thumb{aspect-ratio:16/11;overflow:hidden;background:#e6f1f0}
+.char-card .thumb img{width:100%;height:100%;object-fit:cover;transition:transform .5s}
+.char-card:hover .thumb img{transform:scale(1.06)}
+.char-card .body{padding:1rem 1.1rem 1.2rem;flex:1;display:flex;flex-direction:column;gap:.4rem}
+.char-card h3{margin:0;font-size:1.05rem;color:var(--brand-dark)}
+.char-role{font-size:.8rem;color:var(--accent-dark);font-weight:700;letter-spacing:.04em}
+.char-card p{margin:0;font-size:.92rem;color:var(--ink-soft)}
+.char-card .like-row{
+  margin-top:auto;padding-top:.6rem;display:flex;align-items:center;gap:.6rem;
+}
+.like-btn,.fav-btn{
+  border:1px solid var(--line);background:#fff;border-radius:999px;
+  padding:.3rem .75rem;font-size:.83rem;cursor:pointer;color:var(--ink-soft);
+  display:inline-flex;align-items:center;gap:.3rem;transition:all .2s;
+}
+.like-btn:hover,.fav-btn:hover{border-color:var(--brand-light);color:var(--brand-dark)}
+.like-btn.liked{background:#fdeceb;border-color:#f0b4b0;color:#b23a33}
+.fav-btn.saved{background:#e8f5f4;border-color:var(--brand-light);color:var(--brand-dark)}
+.empty-note{color:var(--ink-soft);font-size:.95rem;padding:.8rem 0}
+
+/* Dragons / feature blocks */
+.feature-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:1.4rem}
+.feature{
+  background:var(--card);border-radius:var(--radius);overflow:hidden;
+  border:1px solid var(--line);box-shadow:var(--shadow);display:grid;
+  grid-template-columns:1fr 1fr;
+}
+.feature img{width:100%;height:100%;min-height:190px;object-fit:cover}
+.feature .body{padding:1.3rem}
+.feature h3{margin:0 0 .5rem;color:var(--brand-dark);font-size:1.08rem}
+.feature p{margin:0 0 .7rem;font-size:.94rem;color:var(--ink-soft)}
+.feature .kbd{font-size:.78rem;color:var(--brand);font-weight:700;letter-spacing:.08em}
+
+/* Review / opinions */
+.review-layout{display:grid;grid-template-columns:1.5fr 1fr;gap:1.6rem;align-items:start}
+.review-card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.5rem;box-shadow:var(--shadow);
+}
+.review-card h3{margin-top:0;color:var(--brand-dark)}
+.review-card p{color:#2b3d4a;font-size:.97rem;margin:0 0 .9rem}
+.score-box{display:flex;align-items:center;gap:1rem;margin-bottom:1rem}
+.score-num{font-size:2.4rem;font-weight:800;color:var(--accent-dark);line-height:1}
+.score-box small{color:var(--ink-soft)}
+.bar{height:6px;border-radius:99px;background:#e3eeee;overflow:hidden;margin-bottom:.9rem}
+.bar i{display:block;height:100%;background:linear-gradient(90deg,var(--brand-light),var(--brand));width:88%}
+.quote{
+  border-left:4px solid var(--accent);padding:.4rem 0 .4rem 1rem;margin:0 0 1.2rem;
+  color:#33485a;font-style:italic;
+}
+
+/* FAQ */
+.faq{display:grid;gap:.8rem;max-width:60rem}
+.faq-item{
+  background:var(--card);border:1px solid var(--line);border-radius:12px;overflow:hidden;
+}
+.faq-q{
+  width:100%;text-align:left;background:none;border:0;cursor:pointer;
+  padding:1rem 1.2rem;font-size:.99rem;font-weight:600;color:var(--brand-dark);
+  display:flex;justify-content:space-between;align-items:center;gap:1rem;
+}
+.faq-q:hover{background:#f0f8f8}
+.faq-q .plus{color:var(--accent-dark);font-size:1.2rem;transition:transform .25s;flex:none}
+.faq-item.open .faq-q .plus{transform:rotate(45deg)}
+.faq-a{padding:0 1.2rem;max-height:0;overflow:hidden;transition:max-height .3s ease,padding .3s ease}
+.faq-item.open .faq-a{max-height:26rem;padding:0 1.2rem 1.1rem}
+.faq-a p{margin:0;font-size:.94rem;color:var(--ink-soft)}
+
+/* Newsletter / tools */
+.tools{
+  background:linear-gradient(135deg,#0d5c58,#127a76);color:#fff;border-radius:22px;
+  padding:2.2rem 1.6rem;display:grid;grid-template-columns:1.2fr 1fr;gap:1.6rem;
+  align-items:center;box-shadow:var(--shadow-lg);
+}
+.tools h2{margin:0 0 .6rem;font-size:1.35rem}
+.tools p{margin:0;color:#cdeceb;font-size:.95rem}
+.tool-actions{display:flex;flex-wrap:wrap;gap:.7rem}
+.tool-actions .btn{font-size:.9rem}
+#toast{
+  position:fixed;left:50%;bottom:2.2rem;transform:translate(-50%,20px);
+  background:var(--ink);color:#fff;padding:.6rem 1.1rem;border-radius:10px;
+  font-size:.9rem;opacity:0;pointer-events:none;transition:opacity .25s,transform .25s;
+  z-index:99;box-shadow:0 10px 24px rgba(0,0,0,.3);
+}
+#toast.show{opacity:1;transform:translate(-50%,0)}
+
+/* Footer */
+.site-footer{
+  background:#0a3130;color:#b9d5d4;margin-top:2rem;padding:2.4rem 1.2rem 1.6rem;
+}
+.footer-inner{
+  max-width:1200px;margin:0 auto;display:grid;
+  grid-template-columns:1.4fr 1fr 1fr;gap:1.6rem;
+}
+.site-footer h3{color:#fff;font-size:1rem;margin:0 0 .7rem}
+.site-footer p,.site-footer li{font-size:.9rem;line-height:1.9;color:#a9cbc9}
+.site-footer ul{list-style:none;padding:0;margin:0}
+.site-footer a{color:#d6ecea}
+.site-footer a:hover{color:#ffcf8a}
+.copyright{
+  max-width:1200px;margin:1.6rem auto 0;padding-top:1rem;
+  border-top:1px solid rgba(255,255,255,.14);font-size:.82rem;color:#8fb5b3;
+  display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;
+}
+
+#toTop{
+  position:fixed;right:1.1rem;bottom:1.4rem;z-index:60;
+  width:2.8rem;height:2.8rem;border-radius:50%;border:0;cursor:pointer;
+  background:var(--brand);color:#fff;font-size:1.1rem;box-shadow:var(--shadow-lg);
+  opacity:0;pointer-events:none;transition:opacity .25s,transform .2s;
+}
+#toTop.show{opacity:1;pointer-events:auto}
+#toTop:hover{transform:translateY(-3px);background:var(--brand-dark)}
+
+/* ---------- Responsive ---------- */
+@media (max-width:1024px){
+  .hero-inner{grid-template-columns:1fr;padding-top:2.6rem}
+  .hero-figure{transform:none;max-width:34rem}
+  .intro-grid,.review-layout,.tools{grid-template-columns:1fr}
+  .feature-grid{grid-template-columns:1fr}
+  .footer-inner{grid-template-columns:1fr 1fr}
+}
+@media (max-width:768px){
+  .nav-toggle{display:inline-block}
+  .nav{
+    position:absolute;left:0;right:0;top:100%;
+    flex-direction:column;gap:0;background:#fff;
+    border-bottom:1px solid var(--line);
+    box-shadow:var(--shadow);padding:.5rem 1rem 1rem;
+    display:none;
+  }
+  .nav.open{display:flex}
+  .nav a{padding:.7rem .6rem;border-radius:8px}
+  .header-inner{flex-wrap:wrap}
+  .section{padding:2.4rem 1.1rem}
+  .feature{grid-template-columns:1fr}
+  .feature img{min-height:160px}
+  .hero-stats{gap:1.2rem}
+  .footer-inner{grid-template-columns:1fr}
+  .logo span.text{display:inline}
+}
+@media (max-width:420px){
+  body{font-size:.98rem}
+  .hero-actions .btn{width:100%;justify-content:center}
+}
+@media (prefers-reduced-motion:reduce){
+  *{animation:none!important;transition:none!important}
+  html{scroll-behavior:auto}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到主要内容</a>
+
+<header class="site-header">
+  <div class="header-inner">
+    <a class="logo" href="#top" aria-label="驯龙高手二 首页">
+      <span class="mark">龙</span><span class="text">驯龙高手二</span>
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav">菜单 ▾</button>
+    <nav class="nav" id="mainNav" aria-label="主导航">
+      <a href="#story">故事梗概</a>
+      <a href="#plot">剧情脉络</a>
+      <a href="#characters">角色档案</a>
+      <a href="#dragons">龙族设定</a>
+      <a href="#review">口碑解读</a>
+      <a href="#faq">常见问答</a>
+    </nav>
+  </div>
+</header>
+
+<section class="hero" id="top">
+  <div class="hero-inner">
+    <div>
+      <span class="hero-tag">维京少年与夜煞的五年之约</span>
+      <h1>驯龙高手二：把成长的勇气，交给风与<em>龙的翅膀</em></h1>
+      <p>当博克岛的少年成长为村里最年轻的驯龙导师，人与龙的故事早就越过了渔村的天际线。本专题围绕《驯龙高手二》展开，从故事走向、人物关系、龙族设定到制作幕后，逐层拆解这部续作之所以动人的原因。</p>
+      <div class="hero-actions">
+        <a class="btn btn-primary" href="#story">开始阅读</a>
+        <a class="btn btn-ghost" href="#characters">查看角色档案</a>
+      </div>
+      <div class="hero-stats">
+        <div><strong>2014</strong><span>北美首映年份</span></div>
+        <div><strong>9–12</strong><span>建议观看年龄</span></div>
+        <div><strong>5</strong><span>年时间跨度设定</span></div>
+        <div><strong>4</strong><span>本页解读板块</span></div>
+      </div>
+    </div>
+    <figure class="hero-figure">
+      <img src="https://images.unsplash.com/photo-1518709268805-4e9042af9f23?auto=format&fit=crop&w=900&q=70" alt="驯龙高手二主题插画：少年与龙在暮色中并肩飞行" loading="eager" width="900" height="675">
+    </figure>
+  </div>
+</section>
+
+<main id="main">
+
+  <!-- 故事梗概 -->
+  <section class="section" id="story">
+    <div class="section-head">
+      <p class="section-kicker">Story Overview</p>
+      <h2>驯龙高手二讲了什么：一场关于“归处”的远征</h2>
+      <p>续作把视线从“如何与龙相处”推进到“人与龙为什么能够同行”，故事的重量也从个体勇气转向族群共处。</p>
+    </div>
+    <div class="intro-grid">
+      <div class="prose">
+        <p>《驯龙高手二》的故事发生在第一部的五年之后。曾经那个见到龙就紧张的小个子维京少年，已经长成博克岛的驯龙导师，他把整个村落改造成了一座与龙共同呼吸的家园：屋顶上有停龙台，训练场里有飞行课，孩子们在龙背上长大。驯龙高手二开篇的这段日常，看似轻松，实则为后来的抉择埋下了最深的伏笔——安稳从来不是终点，而是新的考验。</p>
+        <p>一次外出的飞行探索中，小嗝嗝与没牙仔坠入一片被冰雾遮蔽的隐秘空间，那里生活着数量惊人的野龙，也藏着一位不速之客：失散多年的母亲瓦尔卡。她带来了驯龙高手二中最重要的思想转折——保护不等于圈养。龙不该被当成战力或宠物，而应当被理解、被放归。这条线索与村庄里日益增长的驭龙野心正面冲突，也让整部续作的主题从“驯服”转向“共处”。</p>
+        <p>与此同时，以猎龙谋生的势力盯上了博克岛。对峙的核心，是没牙仔作为夜煞的特殊身份。驯龙高手二并没有把反派写成单纯的恶人，而是将其视为秩序的产物：当有人相信龙只是工具，冲突就无法避免。影片最终靠一场在高空完成的抉择收束，小嗝嗝要学会的不是打得过谁，而是能否在失去依赖的时候仍然站起来。</p>
+        <p>从观感上说，驯龙高手二把飞行段落做得更自由：云层、海面、冰原、熔岩地带轮番登场，镜头几乎全程跟着龙背移动。这种段落不是炫技，而是让人明白，故事里的自由从来不是一句口号，而是一段可以感觉到风向的旅程。</p>
+      </div>
+      <aside class="aside-card">
+        <h3>作品速览</h3>
+        <ul class="fact-list">
+          <li><span>作品类型</span><span>动画冒险长片</span></li>
+          <li><span>故事舞台</span><span>博克岛与冰雾秘境</span></li>
+          <li><span>核心命题</span><span>保护与归放</span></li>
+          <li><span>主角组合</span><span>小嗝嗝 × 没牙仔</span></li>
+          <li><span>情感线索</span><span>母子重逢、族群和解</span></li>
+          <li><span>推荐看点</span><span>三维飞行镜头</span></li>
+        </ul>
+      </aside>
+    </div>
+  </section>
+
+  <!-- 剧情脉络 -->
+  <section class="section" id="plot">
+    <div class="section-head">
+      <p class="section-kicker">Plot Threads</p>
+      <h2>驯龙高手二剧情脉络：四段式推进的成长结构</h2>
+      <p>把剧情拆成几段来看，驯龙高手二的节奏其实相当工整：先建立归属，再打破归属，随后直面冲突，最后重新选择。</p>
+    </div>
+    <ol class="timeline">
+      <li>
+        <h3>第一段：龙栖之地的日常</h3>
+        <p>博克岛在五年间完成蜕变，驯龙变成一门正经的学问。小嗝嗝白天教飞行、晚上修装备，生活被安排得井井有条。这一段刻意放慢节奏，让观众先看见“已经赢得的和平”，才能理解后面失去它时的分量。</p>
+      </li>
+      <li>
+        <h3>第二段：雾中的相遇</h3>
+        <p>一次偏离航线的探索把主角带进冰雾秘境。成群野龙、陌生的驯龙体系、以及那位与龙为伴多年的女性身影，共同构成了驯龙高手二最富诗意的段落。这里的对白不多，更多依靠画面讲述一种截然不同的生活方式。</p>
+      </li>
+      <li>
+        <h3>第三段：两种保护观的对撞</h3>
+        <p>村落希望把龙族纳入管理体系，秘境的主人则坚持让龙回到它们的轨迹。理念分歧与外部威胁叠在一起，紧张感迅速升高。驯龙高手二在这一段最见功力：它让每个立场都有可以理解的理由，而不是简单站队。</p>
+      </li>
+      <li>
+        <h3>第四段：起飞与放手</h3>
+        <p>终章的解决方式并不靠更强的力量压制，而是靠理解与信任重新连接。龙群回到海天之间，主角也完成了从“依赖伙伴”到“理解伙伴”的过渡。这个结尾干净克制，让驯龙高手二在系列中显得格外有分量。</p>
+      </li>
+    </ol>
+  </section>
+
+  <!-- 角色档案 -->
+  <section class="section" id="characters">
+    <div class="section-head">
+      <p class="section-kicker">Character Files</p>
+      <h2>驯龙高手二角色介绍：谁在推动这个故事</h2>
+      <p>点击下方标签筛选角色类别，也可以为喜欢的角色点赞、收藏，页面会即时给出反馈。</p>
+    </div>
+    <div class="char-filter" role="group" aria-label="角色类别筛选">
+      <button class="chip active" data-filter="all">全部角色</button>
+      <button class="chip" data-filter="hero">维京一方</button>
+      <button class="chip" data-filter="dragon">龙族伙伴</button>
+      <button class="chip" data-filter="other">关键人物</button>
+    </div>
+    <div class="char-grid" id="charGrid">
+      <article class="char-card" data-cat="hero">
+        <div class="thumb"><img src="https://images.unsplash.com/photo-1478059425774-fb6e5f6c1d2b?auto=format&fit=crop&w=600&q=70" alt="驯龙高手二角色档案：少年驯龙师小嗝嗝的飞行装备特写" loading="lazy" width="600" height="412"></div>
+        <div class="body">
+          <span class="char-role">维京 · 驯龙导师</span>
+          <h3>小嗝嗝</h3>
+          <p>从被人取笑的瘦弱少年，成长为全岛最懂龙的年轻人。他擅长用图纸和机关解决问题，思路细密，却常常低估自己。驯龙高手二中他面对的不再是证明自己，而是学会承担决定。</p>
+          <div class="like-row">
+            <button class="like-btn" data-likes="128"><span class="ico">♥</span><span class="num">128</span></button>
+            <button class="fav-btn">收藏</button>
+          </div>
+        </div>
+      </article>
+      <article class="char-card" data-cat="dragon">
+        <div class="thumb"><img src="https://images.unsplash.com/photo-1500534623283-312aade485b7?auto=format&fit=crop&w=600&q=70" alt="驯龙高手二龙族设定：夜煞在云层间滑翔的剪影" loading="lazy" width="600" height="412"></div>
+        <div class="body">
+          <span class="char-role">龙族 · 夜煞</span>
+          <h3>没牙仔</h3>
+          <p>通体漆黑、速度极快的夜煞，与小嗝嗝之间有着几乎不用语言的默契。它的身份在驯龙高手二中成为冲突焦点，也让“伙伴”这个词承担了更多含义。</p>
+          <div class="like-row">
+            <button class="like-btn" data-likes="204"><span class="ico">♥</span><span class="num">204</span></button>
+            <button class="fav-btn">收藏</button>
+          </div>
+        </div>
+      </article>
+      <article class="char-card" data-cat="hero">
+        <div class="thumb"><img src="https://images.unsplash.com/photo-1521737604893-d14cc237f11d?auto=format&fit=crop&w=600&q=70" alt="驯龙高手二角色档案：亚丝翠在飞行训练场上的侧影" loading="lazy" width="600" height="412"></div>
+        <div class="body">
+          <span class="char-role">维京 · 飞行高手</span>
+          <h3>亚丝翠</h3>
+          <p>动作干脆、判断果断，是岛上最有行动力的驯龙者之一。她在驯龙高手二中既是战友也是搭档，用行动提醒小嗝嗝：想清楚之后就要去做。</p>
+          <div class="like-row">
+            <button class="like-btn" data-likes="96"><span class="ico">♥</span><span class="num">96</span></button>
+            <button class="fav-btn">收藏</button>
+          </div>
+        </div>
+      </article>
+      <article class="char-card" data-cat="other">
+        <div class="thumb"><img src="https://images.unsplash.com/photo-1519681393784-d120267933ba?auto=format&fit=crop&w=600&q=70" alt="驯龙高手二关键人物：被冰雾笼罩的龙之秘境全景" loading="lazy" width="600" height="412"></div>
+        <div class="body">
+          <span class="char-role">秘境 · 龙之守护者</span>
+          <h3>瓦尔卡</h3>
+          <p>多年隐居冰雾秘境，与野龙共同生活。她相信理解先于控制，这种信念与博克岛的治理方式形成尖锐对照，也是驯龙高手二思想层次最深的一笔。</p>
+          <div class="like-row">
+            <button class="like-btn" data-likes="151"><span class="ico">♥</span><span class="num">151</span></button>
+            <button class="fav-btn">收藏</button>
+          </div>
+        </div>
+      </article>
+      <article class="char-card" data-cat="hero">
+        <div class="thumb"><img src="https://images.unsplash.com/photo-1502082553048-f009c37129b9?auto=format&fit=crop&w=600&q=70" alt="驯龙高手二角色档案：酋长史多瑞克站在村落广场上" loading="lazy" width="600" height="412"></div>
+        <div class="body">
+          <span class="char-role">维京 · 岛上酋长</span>
+          <h3>史多瑞克</h3>
+          <p>小嗝嗝的父亲，性格豪爽却不失细致。他在驯龙高手二里逐渐把主导权交给儿子，这份放手本身，就是父亲最能给的东西。</p>
+          <div class="like-row">
+            <button class="like-btn" data-likes="74"><span class="ico">♥</span><span class="num">74</span></button>
+            <button class="fav-btn">收藏</button>
+          </div>
+        </div>
+      </article>
+      <article class="char-card" data-cat="dragon">
+        <div class="thumb"><img src="https://images.unsplash.com/photo-1444703686981-a3abbc4d4fe3?auto=format&fit=crop&w=600&q=70" alt="驯龙高手二龙族设定：成群野龙在冰原上空盘旋" loading="lazy" width="600" height="412"></div>
+        <div class="body">
+          <span class="char-role">龙族 · 秘境族群</span>
+          <h3>冰雾龙群</h3>
+          <p>生活在秘境中的野龙群体，体型、习性各不相同。它们不服从任何指令，只按自己的规律迁徙。驯龙高手二借这一族群提出一个问题：龙究竟属于谁。</p>
+          <div class="like-row">
+            <button class="like-btn" data-likes="118"><span class="ico">♥</span><span class="num">118</span></button>
+            <button class="fav-btn">收藏</button>
+          </div>
+        </div>
+      </article>
+    </div>
+    <p class="empty-note" id="charEmpty" hidden>该类别下暂时没有符合的角色，试试切换到“全部角色”。</p>
+  </section>
+
+  <!-- 龙族设定 -->
+  <section class="section" id="dragons">
+    <div class="section-head">
+      <p class="section-kicker">Dragon World</p>
+      <h2>驯龙高手二龙族设定：从“驯服”到“共处”的世界观</h2>
+      <p>续作扩充了龙的世界版图，也让“驯龙”这件事有了更谨慎的含义。</p>
+    </div>
+    <div class="feature-grid">
+      <article class="feature">
+        <img src="https://images.unsplash.com/photo-1500375592092-40eb2168fd21?auto=format&fit=crop&w=600&q=70" alt="驯龙高手二设定解读：冰海之上的龙群迁徙路线" loading="lazy" width="600" height="470">
+        <div class="body">
+          <span class="kbd">MIGRATION</span>
+          <h3>迁徙法则</h3>
+          <p>龙群按季节与洋流迁徙，只在固定的休息地聚集。驯龙高手二把这些路线画进地图，让龙的行动有了可追踪的逻辑，也让“放归”不再是抽象概念。</p>
+          <p>理解迁徙，就意味着承认龙有属于自己的时间表，而不是围在人类村子里的飞行工具。</p>
+        </div>
+      </article>
+      <article class="feature">
+        <img src="https://images.unsplash.com/photo-1519681393784-d120267933ba?auto=format&fit=crop&w=600&q=70" alt="驯龙高手二设定解读：终年被冰雾覆盖的秘境山谷" loading="lazy" width="600" height="470">
+        <div class="body">
+          <span class="kbd">SANCTUARY</span>
+          <h3>冰雾秘境</h3>
+          <p>终年不散的冰雾让这里成为天然的保护区。地形复杂、气流紊乱，普通龙难以长时间停留，因此形成了相对封闭的生态。</p>
+          <p>秘境的安静与博克岛的热闹形成对照，也成为驯龙高手二两套生活方式的视觉注脚。</p>
+        </div>
+      </article>
+      <article class="feature">
+        <img src="https://images.unsplash.com/photo-1503435980610-a51f3ddfee50?auto=format&fit=crop&w=600&q=70" alt="驯龙高手二设定解读：龙与驯龙者之间的信任手势" loading="lazy" width="600" height="470">
+        <div class="body">
+          <span class="kbd">BOND</span>
+          <h3>羁绊的边界</h3>
+          <p>人与龙之间的默契建立在长期相处上，而不是命令与服从。驯龙高手二反复强调：真正的伙伴关系，允许对方拥有离开的权利。</p>
+          <p>这条设定让影片的结尾显得格外成熟，也让回看第一部时的感动多了一层理解。</p>
+        </div>
+      </article>
+      <article class="feature">
+        <img src="https://images.unsplash.com/photo-1499244571948-7ccddb3583f1?auto=format&fit=crop&w=600&q=70" alt="驯龙高手二设定解读：村落屋顶上停满龙的生活场景" loading="lazy" width="600" height="470">
+        <div class="body">
+          <span class="kbd">VILLAGE</span>
+          <h3>村落新秩序</h3>
+          <p>博克岛的每条街道都被重新设计：停龙台、饲料仓、飞行训练区彼此呼应。驯龙高手二用大量细节展示“共存”如何落地成具体建筑与日常劳作。</p>
+          <p>正是这些琐碎的生活感，让后面的危机显得真实可信。</p>
+        </div>
+      </article>
+    </div>
+  </section>
+
+  <!-- 口碑解读 -->
+  <section class="section" id="review">
+    <div class="section-head">
+      <p class="section-kicker">Review &amp; Analysis</p>
+      <h2>驯龙高手二影评解析：它为什么比第一部更“痛”也更“亮”</h2>
+      <p>如果第一部是相遇，那么驯龙高手二就是相处、误解与重建。它的情绪浓度明显提高，但它给出的答案反而更温柔。</p>
+    </div>
+    <div class="review-layout">
+      <article class="review-card">
+        <h3>三个值得细看的维度</h3>
+        <p><strong>其一，视野的扩张。</strong>故事从一座小岛延伸到海域与冰原，镜头运动更自由。驯龙高手二把“飞行”拍成了一种可被感受的身体经验，而不只是场景切换。</p>
+        <p><strong>其二，父亲的退让。</strong>父亲角色在片中变得柔软，他不再替儿子做决定，而是学着接受儿子的判断。这条副线处理得克制，却让很多观众在结尾处被打动。</p>
+        <p><strong>其三，反派的复杂性。</strong>对立一方有其现实动机，影片没有回避利益与秩序之间的张力。即便对白不多，也能看出驯龙高手二在人物塑造上的诚意。</p>
+        <blockquote class="quote">“真正长大，不是学会骑得更快，而是学会在风停下来的时候，仍然知道方向。”</blockquote>
+        <p>在视听层面，冰雾秘境的光影、海面反光与熔岩的暖色对比，构成了驯龙高手二最具辨识度的画面语言。配乐在飞行场景里刻意留白，把空间感让给风声，这种处理相当高级。</p>
+        <p>如果要用一句话概括：驯龙高手二是一部讲“放手”的冒险片，它把系列的浪漫与疼痛同时推到了更高处。</p>
+      </article>
+      <aside class="review-card">
+        <h3>观感评分</h3>
+        <div class="score-box">
+          <span class="score-num">8.8</span>
+          <small>综合评分 / 10<br>仅供参考</small>
+        </div>
+        <div class="bar"><i></i></div>
+        <ul class="fact-list">
+          <li><span>画面表现</span><span>9.2</span></li>
+          <li><span>剧情完成度</span><span>8.6</span></li>
+          <li><span>人物弧光</span><span>9.0</span></li>
+          <li><span>情感浓度</span><span>9.3</span></li>
+          <li><span>节奏控制</span><span>8.4</span></li>
+        </ul>
+      </aside>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section class="section" id="faq">
+    <div class="section-head">
+      <p class="section-kicker">FAQ</p>
+      <h2>关于驯龙高手二的常见问答</h2>
+      <p>点击问题即可展开答案，再次点击收起。</p>
+    </div>
+    <div class="faq" id="faqList">
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">驯龙高手二适合什么年龄观看？<span class="plus">＋</span></button>
+        <div class="faq-a"><p>整体适合学龄儿童及以上观众。片中部分情节涉及危险情境与离别情绪，低龄儿童建议由家长陪同观看，并适当解释。驯龙高手二的情感主题是成长与放手，对青少年观众的启发性更强。</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">没看第一部会影响理解驯龙高手二吗？<span class="plus">＋</span></button>
+        <div class="faq-a"><p>影响不大，但会少一些细节共鸣。驯龙高手二在开场用较短篇幅交代了人物关系与村庄变化，主线足以独立成立。若想完整体验小嗝嗝与没牙仔的羁绊变化，建议按顺序观看。</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">驯龙高手二和第一部最大的区别是什么？<span class="plus">＋</span></button>
+        <div class="faq-a"><p>第一部讲“如何建立信任”，驯龙高手二讲“如何守住信任”。冲突的重点从小嗝嗝与龙之间的误解，转向人与龙、族群与族群之间的分歧，主题更社会性，情绪也更复杂。</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">影片中最值得反复观看的段落是哪一段？<span class="plus">＋</span></button>
+        <div class="faq-a"><p>多数观众会选冰雾秘境的探索段落。这一段几乎没有冗长对白，主要靠光影、气流与龙群剪影完成叙事，是驯龙高手二视听语言的集中体现，也最能体现秘境的静谧气质。</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">驯龙高手二的结尾想表达什么？<span class="plus">＋</span></button>
+        <div class="faq-a"><p>结尾强调的是自由与陪伴并不冲突。龙群回到属于它们的天空，并不意味着关系结束。驯龙高手二希望观众理解：真正的伙伴关系，会允许对方按自己的方式生活。</p></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 工具条 -->
+  <section class="section" style="padding-top:0">
+    <div class="tools">
+      <div>
+        <h2>把这一页分享给同样喜欢龙的朋友</h2>
+        <p>复制链接、一键分享或收藏本页，方便随时回来查看驯龙高手二的角色与设定内容。</p>
+      </div>
+      <div class="tool-actions">
+        <button class="btn btn-primary" id="copyLink">复制链接</button>
+        <button class="btn btn-ghost" id="shareBtn" style="border-color:rgba(255,255,255,.5)">分享提示</button>
+        <button class="btn btn-ghost" id="favPage" style="border-color:rgba(255,255,255,.5)">收藏本页</button>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="footer-inner">
+    <div>
+      <h3>驯龙高手二 · 专题站</h3>
+      <p>本页围绕《驯龙高手二》整理剧情脉络、角色档案、龙族设定与观影解读，帮助观众更完整地理解这段关于飞行与成长的故事。</p>
+    </div>
+    <div>
+      <h3>快速导航</h3>
+      <ul>
+        <li><a href="#story">驯龙高手二故事梗概</a></li>
+        <li><a href="#plot">驯龙高手二剧情脉络</a></li>
+        <li><a href="#characters">驯龙高手二角色介绍</a></li>
+        <li><a href="#dragons">驯龙高手二龙族设定</a></li>
+      </ul>
+    </div>
+    <div>
+      <h3>延伸阅读</h3>
+      <ul>
+        <li><a href="#review">驯龙高手二影评解析</a></li>
+        <li><a href="#faq">驯龙高手二常见问答</a></li>
+        <li><a href="#top">回到页面顶部</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="copyright">
+    <span>© 2026 驯龙高手二专题站 · 内容整理与解读</span>
+    <span>影评与评分仅为编辑主观观点</span>
+  </div>
+</footer>
+
+<button id="toTop" aria-label="回到顶部">↑</button>
+<div id="toast" role="status" aria-live="polite"></div>
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"WebSite",
+  "name":"驯龙高手二专题站",
+  "url":"https://example.com/how-to-train-your-dragon-2",
+  "description":"驯龙高手二深度专题：剧情解析、角色介绍、龙族设定与观影指南。",
+  "inLanguage":"zh-CN",
+  "about":{
+    "@type":"CreativeWork",
+    "name":"驯龙高手二",
+    "alternateName":"How to Train Your Dragon 2",
+    "genre":"动画冒险",
+    "datePublished":"2014"
+  }
+}
+</script>
+
+<script>
+(function(){
+  // 移动端导航折叠
+  var toggle=document.getElementById('navToggle');
+  var nav=document.getElementById('mainNav');
+  toggle.addEventListener('click',function(){
+    var open=nav.classList.toggle('open');
+    toggle.setAttribute('aria-expanded',open?'true':'false');
+    toggle.textContent=open?'菜单 ▴':'菜单 ▾';
+  });
+  nav.addEventListener('click',function(e){
+    if(e.target.tagName==='A' && window.innerWidth<=768){
+      nav.classList.remove('open');
+      toggle.setAttribute('aria-expanded','false');
+      toggle.textContent='菜单 ▾';
+    }
+  });
+
+  // 导航高亮（滚动监听）
+  var links=Array.prototype.slice.call(nav.querySelectorAll('a'));
+  var sections=links.map(function(a){return document.querySelector(a.getAttribute('href'));}).filter(Boolean);
+  function highlight(){
+    var y=window.scrollY+120,cur=null;
+    sections.forEach(function(s){ if(s.offsetTop<=y) cur=s; });
+    links.forEach(function(a){
+      var on = cur && a.getAttribute('href')==='#'+cur.id;
+      a.classList.toggle('active',!!on);
+    });
+  }
+  window.addEventListener('scroll',highlight,{passive:true});
+  highlight();
+
+  // 提示音 Toast
+  var toast=document.getElementById('toast');
+  var timer=null;
+  function showToast(msg){
+    toast.textContent=msg;
+    toast.classList.add('show');
+    clearTimeout(timer);
+    timer=setTimeout(function(){toast.classList.remove('show');},2000);
+  }
+
+  // 角色筛选
+  var chips=document.querySelectorAll('.chip');
+  var cards=document.querySelectorAll('#charGrid .char-card');
+  var emptyNote=document.getElementById('charEmpty');
+  chips.forEach(function(chip){
+    chip.addEventListener('click',function(){
+      chips.forEach(function(c){c.classList.remove('active');});
+      chip.classList.add('active');
+      var f=chip.dataset.filter, shown=0;
+      cards.forEach(function(card){
+        var ok = (f==='all') || card.dataset.cat===f;
+        card.style.display = ok ? '' : 'none';
+        if(ok) shown++;
+      });
+      emptyNote.hidden = shown>0;
+    });
+  });
+
+  // 点赞
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      var numEl=btn.querySelector('.num');
+      var base=parseInt(btn.dataset.likes,10)||0;
+      var liked=btn.classList.toggle('liked');
+      btn.querySelector('.ico').textContent = liked ? '♥' : '♡';
+      numEl.textContent = liked ? base+1 : base;
+      if(liked) showToast('已为这个角色点赞');
+    });
+  });
+
+  // 收藏角色
+  document.querySelectorAll('.fav-btn').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      var saved=btn.classList.toggle('saved');
+      btn.textContent=saved?'已收藏':'收藏';
+      showToast(saved?'已加入收藏夹':'已取消收藏');
+    });
+  });
+
+  // FAQ 折叠
+  document.querySelectorAll('.faq-q').forEach(function(q){
+    q.addEventListener('click',function(){
+      var item=q.parentElement;
+      var open=item.classList.toggle('open');
+      q.setAttribute('aria-expanded',open?'true':'false');
+    });
+  });
+
+  // 复制链接
+  document.getElementById('copyLink').addEventListener('click',function(){
+    var url=location.href;
+    function done(){showToast('链接已复制，快去分享吧');}
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(done,function(){showToast('复制失败，请手动复制地址栏链接');});
+    }else{
+      var ta=document.createElement('textarea');
+      ta.value=url;document.body.appendChild(ta);ta.select();
+      try{document.execCommand('copy');done();}catch(e){showToast('复制失败，请手动复制地址栏链接');}
+      document.body.removeChild(ta);
+    }
+  });
+
+  // 分享提示
+  document.getElementById('shareBtn').addEventListener('click',function(){
+    if(navigator.share){
+      navigator.share({title:document.title,url:location.href}).catch(function(){});
+    }else{
+      showToast('可复制链接后分享给朋友');
+    }
+  });
+
+  // 收藏本页
+  var favPage=document.getElementById('favPage');
+  favPage.addEventListener('click',function(){
+    var on=favPage.dataset.on==='1';
+    favPage.dataset.on=on?'0':'1';
+    favPage.textContent=on?'收藏本页':'已收藏本页';
+    showToast(on?'已取消收藏本页':'已收藏本页');
+  });
+
+  // 回到顶部
+  var toTop=document.getElementById('toTop');
+  window.addEventListener('scroll',function(){
+    toTop.classList.toggle('show',window.scrollY>420);
+  },{passive:true});
+  toTop.addEventListener('click',function(){
+    window.scrollTo({top:0,behavior:'smooth'});
+  });
+})();
+</script>
+</body>
+</html>
