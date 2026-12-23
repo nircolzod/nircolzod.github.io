@@ -1,0 +1,1098 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>金果影视_影视制作公司_影视后期与品牌影像服务</title>
+<meta name="description" content="金果影视是一家专注品牌影像与商业视频制作的影视公司，提供企业宣传片、广告片、纪录片、影视后期与短视频内容服务，用电影级镜头讲述品牌故事。">
+<meta name="keywords" content="金果影视,影视制作公司,影视后期,品牌影像,企业宣传片,广告片拍摄,纪录片制作">
+<meta name="author" content="金果影视">
+<meta name="robots" content="index,follow">
+<meta property="og:title" content="金果影视_影视制作公司_影视后期与品牌影像服务">
+<meta property="og:description" content="金果影视专注品牌影像与商业视频制作，提供企业宣传片、广告片、纪录片与影视后期服务。">
+<meta property="og:type" content="website">
+<link rel="canonical" href="https://www.jinguoyingshi.example/">
+<style>
+:root{
+  --brand:#8a3ffc;
+  --brand-deep:#5a1fb8;
+  --accent:#ff7a45;
+  --ink:#1c1a2b;
+  --ink-2:#4a4660;
+  --line:#e3e0ef;
+  --bg:#f7f6fc;
+  --card:#ffffff;
+  --ok:#12a05c;
+  --radius:16px;
+  --shadow:0 10px 30px rgba(38,28,70,.09);
+  --shadow-lg:0 18px 50px rgba(38,28,70,.16);
+}
+*{box-sizing:border-box;}
+html{scroll-behavior:smooth;}
+body{
+  margin:0;
+  font-family:"PingFang SC","Microsoft YaHei","Hiragino Sans GB",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:1rem;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block;}
+a{color:var(--brand-deep);text-decoration:none;}
+a:hover{color:var(--accent);}
+h1,h2,h3{line-height:1.3;margin:0 0 .6em;}
+h1{font-size:clamp(1.7rem,4.6vw,2.9rem);}
+h2{font-size:clamp(1.4rem,3.2vw,2.1rem);}
+h3{font-size:clamp(1.05rem,2.2vw,1.3rem);}
+p{margin:0 0 1em;}
+:focus-visible{outline:3px solid var(--accent);outline-offset:3px;border-radius:6px;}
+.skip{
+  position:absolute;left:-9999px;top:0;background:var(--brand);color:#fff;
+  padding:.7rem 1.2rem;border-radius:0 0 10px 0;z-index:200;
+}
+.skip:focus{left:0;}
+
+/* header */
+.site-header{
+  position:sticky;top:0;z-index:100;
+  background:rgba(255,255,255,.86);
+  backdrop-filter:blur(12px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{
+  max-width:1200px;margin:0 auto;padding:.75rem 1.2rem;
+  display:flex;align-items:center;gap:1rem;
+}
+.logo{
+  font-size:1.28rem;font-weight:800;letter-spacing:.04em;
+  color:var(--brand-deep);white-space:nowrap;
+  display:flex;align-items:center;gap:.5rem;
+}
+.logo .dot{
+  width:.85rem;height:.85rem;border-radius:50%;
+  background:linear-gradient(135deg,var(--brand),var(--accent));
+  box-shadow:0 0 0 4px rgba(138,63,252,.18);
+}
+.nav-toggle{
+  margin-left:auto;display:none;
+  background:var(--brand);color:#fff;border:0;border-radius:10px;
+  padding:.5rem .85rem;font-size:.95rem;cursor:pointer;
+}
+.nav{
+  display:flex;gap:.2rem;flex-wrap:wrap;margin-left:auto;
+}
+.nav a{
+  padding:.5rem .8rem;border-radius:10px;color:var(--ink-2);
+  font-size:.95rem;font-weight:600;transition:.22s;
+}
+.nav a:hover,.nav a:focus-visible{background:rgba(138,63,252,.1);color:var(--brand-deep);}
+.nav a.active{background:var(--brand);color:#fff;}
+.header-cta{
+  background:linear-gradient(135deg,var(--brand),var(--brand-deep));
+  color:#fff;padding:.55rem 1rem;border-radius:10px;font-weight:700;
+  font-size:.92rem;white-space:nowrap;border:0;cursor:pointer;font-family:inherit;
+}
+.header-cta:hover{color:#fff;transform:translateY(-1px);box-shadow:var(--shadow);}
+
+/* hero */
+.hero{
+  position:relative;overflow:hidden;color:#fff;
+  background:radial-gradient(circle at 12% 18%,rgba(138,63,252,.55),transparent 60%),
+             radial-gradient(circle at 85% 78%,rgba(255,122,69,.42),transparent 55%),
+             linear-gradient(150deg,#191733,#2b1f4d 55%,#17152b);
+}
+.hero::after{
+  content:"";position:absolute;inset:0;
+  background:repeating-linear-gradient(115deg,rgba(255,255,255,.045) 0 2px,transparent 2px 26px);
+  pointer-events:none;
+}
+.hero-inner{
+  position:relative;z-index:2;max-width:1200px;margin:0 auto;
+  padding:clamp(3rem,8vw,6rem) 1.2rem clamp(2.5rem,6vw,4.5rem);
+  display:grid;grid-template-columns:1.1fr .9fr;gap:2.5rem;align-items:center;
+}
+.hero-tag{
+  display:inline-flex;align-items:center;gap:.5rem;
+  background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.28);
+  padding:.35rem .9rem;border-radius:999px;font-size:.85rem;margin-bottom:1.1rem;
+}
+.hero h1{color:#fff;margin-bottom:1rem;}
+.hero h1 em{
+  font-style:normal;
+  background:linear-gradient(100deg,#ffd166,#ff9a5c);
+  -webkit-background-clip:text;background-clip:text;color:transparent;
+}
+.hero p.lead{color:#ded9f5;font-size:1.05rem;max-width:52ch;}
+.hero-actions{display:flex;gap:.8rem;flex-wrap:wrap;margin-top:1.4rem;}
+.btn{
+  display:inline-block;padding:.8rem 1.5rem;border-radius:12px;font-weight:700;
+  font-size:.98rem;border:2px solid transparent;cursor:pointer;font-family:inherit;
+  transition:.24s;text-align:center;
+}
+.btn-primary{background:linear-gradient(135deg,var(--accent),#ff5f6d);color:#fff;}
+.btn-primary:hover{color:#fff;transform:translateY(-2px);box-shadow:0 14px 30px rgba(255,95,109,.35);}
+.btn-ghost{background:rgba(255,255,255,.1);border-color:rgba(255,255,255,.5);color:#fff;}
+.btn-ghost:hover{background:#fff;color:var(--brand-deep);}
+.hero-figure{
+  position:relative;border-radius:22px;overflow:hidden;
+  box-shadow:0 30px 70px rgba(0,0,0,.45);border:1px solid rgba(255,255,255,.18);
+}
+.hero-figure img{aspect-ratio:4/3;object-fit:cover;}
+.hero-badge{
+  position:absolute;bottom:.9rem;left:.9rem;
+  background:rgba(20,16,40,.72);color:#fff;font-size:.82rem;font-weight:600;
+  padding:.45rem .8rem;border-radius:10px;backdrop-filter:blur(6px);
+}
+.hero-stats{
+  position:relative;z-index:2;max-width:1200px;margin:0 auto;
+  padding:0 1.2rem 2.4rem;
+  display:grid;grid-template-columns:repeat(4,1fr);gap:1rem;
+}
+.stat{
+  background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.16);
+  border-radius:14px;padding:1rem 1.1rem;
+}
+.stat b{display:block;font-size:clamp(1.3rem,3vw,1.8rem);color:#ffd166;}
+.stat span{font-size:.85rem;color:#c9c3e6;}
+
+/* sections */
+section{padding:clamp(2.6rem,6vw,4.5rem) 0;}
+.wrap{max-width:1200px;margin:0 auto;padding:0 1.2rem;}
+.sec-head{max-width:760px;margin-bottom:2.2rem;}
+.eyebrow{
+  display:inline-block;font-size:.82rem;font-weight:800;letter-spacing:.14em;
+  color:var(--brand);text-transform:uppercase;margin-bottom:.6rem;
+}
+.sec-head p{color:var(--ink-2);}
+.alt-bg{background:linear-gradient(180deg,#ffffff,#f4f2fd);}
+.grid-3{display:grid;grid-template-columns:repeat(3,1fr);gap:1.4rem;}
+.grid-2{display:grid;grid-template-columns:repeat(2,1fr);gap:1.6rem;}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.5rem;box-shadow:var(--shadow);
+  transition:transform .26s,box-shadow .26s,border-color .26s;
+  display:flex;flex-direction:column;
+}
+.card:hover,.card:focus-within{
+  transform:translateY(-6px);box-shadow:var(--shadow-lg);border-color:rgba(138,63,252,.45);
+}
+.card .icon{
+  width:46px;height:46px;border-radius:13px;display:grid;place-items:center;
+  background:linear-gradient(135deg,rgba(138,63,252,.16),rgba(255,122,69,.18));
+  color:var(--brand-deep);font-weight:800;font-size:1.05rem;margin-bottom:.9rem;
+}
+.card p{color:var(--ink-2);font-size:.96rem;margin-bottom:.7rem;}
+.tags{display:flex;flex-wrap:wrap;gap:.4rem;margin-top:auto;}
+.tag{
+  font-size:.78rem;padding:.24rem .62rem;border-radius:999px;
+  background:rgba(138,63,252,.1);color:var(--brand-deep);font-weight:700;
+}
+
+/* filter */
+.filter-bar{
+  display:flex;flex-wrap:wrap;gap:.7rem;align-items:center;
+  margin-bottom:1.6rem;background:#fff;border:1px solid var(--line);
+  padding:.9rem 1rem;border-radius:14px;box-shadow:var(--shadow);
+}
+.filter-bar input[type="search"]{
+  flex:1 1 240px;min-width:0;padding:.62rem .9rem;border-radius:10px;
+  border:1.5px solid var(--line);font-size:.95rem;font-family:inherit;color:var(--ink);
+  background:#fbfaff;
+}
+.filter-bar input[type="search"]:focus{border-color:var(--brand);outline:none;box-shadow:0 0 0 3px rgba(138,63,252,.18);}
+.chip{
+  border:1.5px solid var(--line);background:#fff;color:var(--ink-2);
+  padding:.42rem .9rem;border-radius:999px;font-size:.86rem;font-weight:700;
+  cursor:pointer;font-family:inherit;transition:.2s;
+}
+.chip:hover{border-color:var(--brand);color:var(--brand-deep);}
+.chip[aria-pressed="true"]{background:var(--brand);border-color:var(--brand);color:#fff;}
+.filter-count{font-size:.85rem;color:var(--ink-2);margin-left:auto;white-space:nowrap;}
+.empty-tip{
+  display:none;text-align:center;padding:2.4rem 1rem;color:var(--ink-2);
+  background:#fff;border:1px dashed var(--line);border-radius:14px;
+}
+.empty-tip.show{display:block;}
+
+/* works */
+.work-card{overflow:hidden;padding:0;}
+.work-card .thumb{position:relative;overflow:hidden;background:#221d3a;}
+.work-card .thumb img{aspect-ratio:16/10;object-fit:cover;transition:transform .5s;}
+.work-card:hover .thumb img{transform:scale(1.07);}
+.work-card .thumb::after{
+  content:"";position:absolute;inset:0;
+  background:linear-gradient(180deg,transparent 45%,rgba(22,16,44,.72));
+}
+.work-card .body{padding:1.1rem 1.3rem 1.3rem;}
+.work-meta{font-size:.82rem;color:var(--brand);font-weight:800;letter-spacing:.06em;margin-bottom:.4rem;}
+.work-card h3{margin-bottom:.5rem;}
+.work-card p{font-size:.93rem;color:var(--ink-2);margin-bottom:0;}
+.card-actions{
+  display:flex;gap:.55rem;align-items:center;margin-top:1rem;flex-wrap:wrap;
+}
+.mini{
+  border:1.5px solid var(--line);background:#fff;color:var(--ink-2);
+  border-radius:999px;padding:.34rem .8rem;font-size:.84rem;font-weight:700;
+  cursor:pointer;font-family:inherit;display:inline-flex;align-items:center;gap:.35rem;
+  transition:.2s;
+}
+.mini:hover{border-color:var(--brand);color:var(--brand-deep);background:rgba(138,63,252,.06);}
+.mini.liked{border-color:var(--accent);color:#c8410f;background:rgba(255,122,69,.12);}
+.mini.saved{border-color:var(--ok);color:#0b7d47;background:rgba(18,160,92,.12);}
+
+/* process */
+.timeline{display:grid;grid-template-columns:repeat(4,1fr);gap:1.2rem;counter-reset:step;}
+.step{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.4rem;position:relative;box-shadow:var(--shadow);
+  transition:.26s;
+}
+.step:hover{transform:translateY(-5px);box-shadow:var(--shadow-lg);}
+.step::before{
+  counter-increment:step;content:"0" counter(step);
+  font-size:1.6rem;font-weight:900;color:rgba(138,63,252,.24);
+  display:block;margin-bottom:.4rem;
+}
+.step h3{font-size:1.02rem;}
+.step p{font-size:.92rem;color:var(--ink-2);margin:0;}
+
+/* split */
+.split{display:grid;grid-template-columns:1fr 1fr;gap:2.4rem;align-items:center;}
+.split figure{margin:0;border-radius:20px;overflow:hidden;box-shadow:var(--shadow-lg);}
+.split figure img{aspect-ratio:3/2;object-fit:cover;}
+.checklist{list-style:none;padding:0;margin:1.2rem 0 0;display:grid;gap:.7rem;}
+.checklist li{
+  display:flex;gap:.7rem;align-items:flex-start;font-size:.96rem;color:var(--ink-2);
+  background:#fff;border:1px solid var(--line);border-radius:12px;padding:.8rem .95rem;
+}
+.checklist li::before{
+  content:"✓";flex:0 0 auto;width:22px;height:22px;border-radius:50%;
+  background:rgba(18,160,92,.14);color:var(--ok);font-size:.85rem;font-weight:900;
+  display:grid;place-items:center;margin-top:.15rem;
+}
+
+/* faq */
+.faq-list{display:grid;gap:.8rem;max-width:900px;}
+details.faq{
+  background:#fff;border:1px solid var(--line);border-radius:14px;
+  padding:1rem 1.2rem;box-shadow:var(--shadow);transition:.2s;
+}
+details.faq[open]{border-color:rgba(138,63,252,.5);box-shadow:var(--shadow-lg);}
+details.faq summary{
+  cursor:pointer;font-weight:700;list-style:none;display:flex;
+  justify-content:space-between;gap:1rem;align-items:center;font-size:1rem;
+}
+details.faq summary::-webkit-details-marker{display:none;}
+details.faq summary::after{
+  content:"＋";color:var(--brand);font-weight:900;font-size:1.15rem;flex:0 0 auto;
+  transition:transform .22s;
+}
+details.faq[open] summary::after{content:"－";transform:rotate(0);}
+details.faq p{margin:.8rem 0 0;color:var(--ink-2);font-size:.95rem;}
+
+/* contact */
+.contact-wrap{
+  background:linear-gradient(145deg,#241c46,#3b2470 60%,#1d1836);
+  color:#fff;border-radius:24px;padding:clamp(1.8rem,4.5vw,3rem);
+  display:grid;grid-template-columns:1.1fr .9fr;gap:2rem;align-items:start;
+}
+.contact-wrap h2{color:#fff;}
+.contact-wrap p{color:#d7d1f0;}
+.contact-info{list-style:none;padding:0;margin:1.2rem 0 0;display:grid;gap:.7rem;}
+.contact-info li{display:flex;gap:.7rem;font-size:.95rem;color:#e6e2f8;}
+.contact-info b{color:#ffd166;}
+.form-card{background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.18);border-radius:18px;padding:1.4rem;}
+.form-card label{display:block;font-size:.85rem;font-weight:700;margin:.6rem 0 .3rem;color:#ded9f5;}
+.form-card input,.form-card textarea,.form-card select{
+  width:100%;padding:.62rem .8rem;border-radius:10px;border:1.5px solid rgba(255,255,255,.28);
+  background:rgba(255,255,255,.95);color:var(--ink);font-family:inherit;font-size:.94rem;
+}
+.form-card textarea{min-height:96px;resize:vertical;}
+.form-card button{width:100%;margin-top:1rem;}
+.form-msg{font-size:.88rem;font-weight:700;margin-top:.8rem;color:#9ff0c2;min-height:1.2em;}
+
+/* footer */
+.site-footer{background:#15122b;color:#b9b3d6;padding:2.6rem 0 1.4rem;}
+.footer-grid{
+  max-width:1200px;margin:0 auto;padding:0 1.2rem;
+  display:grid;grid-template-columns:1.5fr 1fr 1fr 1fr;gap:1.8rem;
+}
+.site-footer h3{color:#fff;font-size:1rem;margin-bottom:.8rem;}
+.site-footer a{color:#b9b3d6;font-size:.92rem;}
+.site-footer a:hover{color:var(--accent);}
+.site-footer ul{list-style:none;padding:0;margin:0;display:grid;gap:.5rem;}
+.footer-brand .logo{color:#fff;margin-bottom:.7rem;}
+.footer-brand p{font-size:.92rem;max-width:34ch;}
+.footer-bottom{
+  max-width:1200px;margin:1.8rem auto 0;padding:1rem 1.2rem 0;
+  border-top:1px solid rgba(255,255,255,.12);
+  display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;
+  font-size:.85rem;color:#8d87ac;
+}
+
+/* toast + modal + back-to-top */
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,140%);
+  background:#1c1a2b;color:#fff;padding:.75rem 1.3rem;border-radius:12px;
+  font-size:.92rem;font-weight:700;box-shadow:var(--shadow-lg);z-index:300;
+  transition:transform .32s cubic-bezier(.2,.9,.3,1.2);max-width:88vw;text-align:center;
+}
+.toast.show{transform:translate(-50%,0);}
+.modal-mask{
+  position:fixed;inset:0;background:rgba(20,16,38,.62);backdrop-filter:blur(3px);
+  display:none;align-items:center;justify-content:center;padding:1.2rem;z-index:400;
+}
+.modal-mask.show{display:flex;}
+.modal{
+  background:#fff;border-radius:18px;max-width:560px;width:100%;max-height:86vh;
+  overflow:auto;padding:1.6rem;box-shadow:0 30px 80px rgba(0,0,0,.4);
+}
+.modal h3{margin-bottom:.8rem;}
+.modal p{font-size:.95rem;color:var(--ink-2);}
+.modal .modal-actions{display:flex;gap:.7rem;justify-content:flex-end;margin-top:1.2rem;flex-wrap:wrap;}
+.back-top{
+  position:fixed;right:1.1rem;bottom:1.1rem;z-index:150;
+  width:46px;height:46px;border-radius:50%;border:0;cursor:pointer;
+  background:linear-gradient(135deg,var(--brand),var(--brand-deep));color:#fff;
+  font-size:1.1rem;font-weight:900;box-shadow:var(--shadow-lg);
+  opacity:0;pointer-events:none;transition:.3s;font-family:inherit;
+}
+.back-top.show{opacity:1;pointer-events:auto;}
+.back-top:hover{transform:translateY(-3px);}
+
+/* responsive */
+@media (max-width:1024px){
+  .hero-inner{grid-template-columns:1fr;gap:2rem;}
+  .hero-stats{grid-template-columns:repeat(2,1fr);}
+  .grid-3{grid-template-columns:repeat(2,1fr);}
+  .timeline{grid-template-columns:repeat(2,1fr);}
+  .footer-grid{grid-template-columns:1fr 1fr;}
+  .contact-wrap{grid-template-columns:1fr;}
+}
+@media (max-width:768px){
+  .nav-toggle{display:inline-block;}
+  .nav{
+    position:absolute;left:0;right:0;top:100%;
+    background:#fff;border-bottom:1px solid var(--line);
+    flex-direction:column;gap:0;padding:.6rem 1.2rem 1rem;
+    box-shadow:var(--shadow-lg);display:none;
+  }
+  .nav.open{display:flex;}
+  .nav a{padding:.75rem .4rem;border-bottom:1px solid var(--line);border-radius:0;}
+  .header-cta{display:none;}
+  .grid-3,.grid-2,.timeline{grid-template-columns:1fr;}
+  .split{grid-template-columns:1fr;gap:1.6rem;}
+  .hero-stats{grid-template-columns:1fr 1fr;}
+  .footer-grid{grid-template-columns:1fr;}
+  .filter-count{margin-left:0;width:100%;}
+  section{padding:2.2rem 0;}
+}
+@media (prefers-reduced-motion:reduce){
+  *{transition:none!important;animation:none!important;}
+  html{scroll-behavior:auto;}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到主要内容</a>
+
+<header class="site-header">
+  <div class="header-inner">
+    <a class="logo" href="#top" aria-label="金果影视 首页"><span class="dot" aria-hidden="true"></span>金果影视</a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="primaryNav">☰ 菜单</button>
+    <nav class="nav" id="primaryNav" aria-label="主导航">
+      <a href="#about">关于金果</a>
+      <a href="#services">影视服务</a>
+      <a href="#works">精选作品</a>
+      <a href="#process">制作流程</a>
+      <a href="#faq">常见问题</a>
+      <a href="#contact">联系咨询</a>
+    </nav>
+    <button class="header-cta" type="button" data-open-modal="brief">预约提案</button>
+  </div>
+</header>
+
+<main id="main">
+
+  <!-- HERO -->
+  <section class="hero" id="top">
+    <div class="hero-inner">
+      <div>
+        <span class="hero-tag">品牌影像全案 · 电影级制作</span>
+        <h1>金果影视，用光影把品牌故事拍成<em>值得反复观看的短片</em></h1>
+        <p class="lead">金果影视成立于2013年，是一家集创意策划、拍摄执行、剪辑特效与声音设计于一体的影视制作公司。我们为制造业、科技、医疗、文旅与消费品客户提供企业宣传片、广告片、纪录片、产品影片与短视频矩阵内容，让每一帧画面都服务于清晰的商业目标。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#works">查看精选作品</a>
+          <button class="btn btn-ghost" type="button" data-open-modal="brief">免费获取拍摄方案</button>
+        </div>
+      </div>
+      <figure class="hero-figure">
+        <img src="https://images.unsplash.com/photo-1485846234645-a62644f84728?auto=format&fit=crop&w=1000&q=80" alt="金果影视摄影团队在影棚内使用电影摄影机进行品牌广告片拍摄" width="1000" height="750" loading="lazy">
+        <figcaption class="hero-badge">影棚实拍 · 4K 电影级画面</figcaption>
+      </figure>
+    </div>
+    <div class="hero-stats">
+      <div class="stat"><b>1200+</b><span>已交付影片项目</span></div>
+      <div class="stat"><b>13年</b><span>品牌影像制作经验</span></div>
+      <div class="stat"><b>46</b><span>专业制片与技术团队</span></div>
+      <div class="stat"><b>98%</b><span>客户续约与转介绍率</span></div>
+    </div>
+  </section>
+
+  <!-- ABOUT -->
+  <section id="about" class="alt-bg">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">About Jinguo</span>
+        <h2>关于金果影视：一家把商业目标放在画面之前的影视公司</h2>
+        <p>很多客户第一次接触金果影视，都会先问一句：为什么叫金果？我们的答案是，一颗果实需要经历长时间的生长才能成熟，一部影视作品同样需要从策略、剧本、分镜到拍摄与后期的完整周期。金果影视坚持"先想清楚，再拍摄"的工作方式，让预算花在真正被观众看见的地方。</p>
+      </div>
+      <div class="grid-3">
+        <article class="card">
+          <div class="icon" aria-hidden="true">策</div>
+          <h3>策略先行的创意策划</h3>
+          <p>金果影视的策划团队会在开机前完成受众分析、核心信息提炼与影片结构设计，避免影片"好看但讲不清"。我们用一句话总结每支影片的传播任务，再倒推镜头语言与叙事节奏。</p>
+          <div class="tags"><span class="tag">品牌定位</span><span class="tag">脚本分镜</span><span class="tag">传播策略</span></div>
+        </article>
+        <article class="card">
+          <div class="icon" aria-hidden="true">拍</div>
+          <h3>电影级拍摄与技术班底</h3>
+          <p>从ARRI、RED到稳定器、摇臂、航拍与棚内灯光系统，金果影视拥有自有的核心摄影与灯光设备，并长期合作专业摄影指导、美术与造型团队，保证画面质感稳定可控。</p>
+          <div class="tags"><span class="tag">商业摄影</span><span class="tag">灯光设计</span><span class="tag">航拍</span></div>
+        </article>
+        <article class="card">
+          <div class="icon" aria-hidden="true">后</div>
+          <h3>一体化影视后期中心</h3>
+          <p>金果影视后期团队覆盖剪辑、调色、动效包装、三维动画、混音与配音，全流程在内部完成，既压缩沟通成本，也确保从粗剪到成片的风格一致性。</p>
+          <div class="tags"><span class="tag">剪辑调色</span><span class="tag">动效包装</span><span class="tag">声音设计</span></div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- SERVICES -->
+  <section id="services">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">Services</span>
+        <h2>金果影视提供的六类核心影视制作服务</h2>
+        <p>无论是一次年度品牌发布，还是一条需要快速上线的短视频，金果影视都可以根据预算规模、传播场景与交付周期，匹配对应的制作配置。</p>
+      </div>
+      <div class="grid-3">
+        <article class="card">
+          <div class="icon" aria-hidden="true">片</div>
+          <h3>企业宣传片与品牌片</h3>
+          <p>适合企业形象展示、招商路演、展会循环播放与官网首页。金果影视会从企业发展脉络中提炼最具说服力的三到五个事实，用实景与人物访谈交织的方式呈现实力。</p>
+          <div class="tags"><span class="tag">3–8分钟</span><span class="tag">实景拍摄</span></div>
+        </article>
+        <article class="card">
+          <div class="icon" aria-hidden="true">广</div>
+          <h3>商业广告片与TVC</h3>
+          <p>面向新品上市与节点营销，强调视觉冲击与记忆点。金果影视的广告片服务包含创意提案、故事板绘制、演员与场地统筹、成片与多版本切条交付。</p>
+          <div class="tags"><span class="tag">15/30秒</span><span class="tag">全媒体适配</span></div>
+        </article>
+        <article class="card">
+          <div class="icon" aria-hidden="true">纪</div>
+          <h3>纪录片与人物访谈</h3>
+          <p>用于品牌周年、非遗题材、匠人故事与科研成果记录。纪录片重在真实与时间感，金果影视会投入更长的拍摄周期，捕捉不可复制的现场细节。</p>
+          <div class="tags"><span class="tag">长期跟拍</span><span class="tag">真实叙事</span></div>
+        </article>
+        <article class="card">
+          <div class="icon" aria-hidden="true">品</div>
+          <h3>产品影像与三维演示</h3>
+          <p>针对工业设备、精密仪器与消费电子，结合微距拍摄、棚拍布光与三维建模，把难以用言语说明的内部结构与工作原理讲清楚。</p>
+          <div class="tags"><span class="tag">微距</span><span class="tag">三维动画</span></div>
+        </article>
+        <article class="card">
+          <div class="icon" aria-hidden="true">短</div>
+          <h3>短视频矩阵与直播内容</h3>
+          <p>按平台节奏批量生产竖版内容，包含脚本模板、口播指导与剪辑规范。金果影视帮助品牌搭建可长期运转的内容生产流程，而非一次性交付。</p>
+          <div class="tags"><span class="tag">竖版内容</span><span class="tag">批量交付</span></div>
+        </article>
+        <article class="card">
+          <div class="icon" aria-hidden="true">后</div>
+          <h3>影视后期与素材修复</h3>
+          <p>承接外部拍摄素材的后期制作，包括粗剪精剪、电影调色、字幕包装、旧素材修复与多语言版本输出，适合已有拍摄团队但缺少后期人力的企业。</p>
+          <div class="tags"><span class="tag">调色</span><span class="tag">多语言版本</span></div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- WORKS -->
+  <section id="works" class="alt-bg">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">Selected Works</span>
+        <h2>金果影视精选作品：从工厂车间到城市街头的真实拍摄现场</h2>
+        <p>下面的项目截取自金果影视近三年的公开作品库。你可以用标签筛选或关键词搜索，快速找到与你所在行业接近的案例参考。</p>
+      </div>
+
+      <div class="filter-bar" role="search">
+        <input type="search" id="workSearch" placeholder="搜索作品名称、行业或关键词…" aria-label="搜索金果影视作品">
+        <button class="chip" type="button" data-filter="all" aria-pressed="true">全部</button>
+        <button class="chip" type="button" data-filter="制造" aria-pressed="false">制造业</button>
+        <button class="chip" type="button" data-filter="科技" aria-pressed="false">科技</button>
+        <button class="chip" type="button" data-filter="文旅" aria-pressed="false">文旅</button>
+        <button class="chip" type="button" data-filter="消费" aria-pressed="false">消费品</button>
+        <span class="filter-count" id="filterCount">共 6 个作品</span>
+      </div>
+
+      <div class="grid-3" id="workGrid">
+        <article class="card work-card" data-tags="制造 宣传片">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1565043666747-69f6646db940?auto=format&fit=crop&w=800&q=80" alt="金果影视为精密制造企业拍摄的企业宣传片车间实景画面" width="800" height="500" loading="lazy">
+          </div>
+          <div class="body">
+            <div class="work-meta">企业宣传片 · 制造业</div>
+            <h3>智造新生：精密装备企业形象片</h3>
+            <p>以一位质检工程师的一天为叙事线索，串联研发、焊接与出厂测试三个核心场景，让抽象的制造能力变成可以被观众跟随的过程。</p>
+            <div class="card-actions">
+              <button class="mini like-btn" type="button" data-likes="128">♡ 点赞 <span class="like-num">128</span></button>
+              <button class="mini save-btn" type="button">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card work-card" data-tags="科技 广告片">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=800&q=80" alt="金果影视拍摄的科技产品广告片电路板微距画面" width="800" height="500" loading="lazy">
+          </div>
+          <div class="body">
+            <div class="work-meta">产品广告片 · 科技</div>
+            <h3>光速响应：智能模组新品广告</h3>
+            <p>棚拍微距配合三维剖面动画，把模组的响应速度转化为肉眼可见的光线流动，并在结尾用三个字落脚到品牌主张。</p>
+            <div class="card-actions">
+              <button class="mini like-btn" type="button" data-likes="96">♡ 点赞 <span class="like-num">96</span></button>
+              <button class="mini save-btn" type="button">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card work-card" data-tags="文旅 纪录片">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1506905925346-21bda4d32df4?auto=format&fit=crop&w=800&q=80" alt="金果影视拍摄的文旅纪录片中山峦日出航拍画面" width="800" height="500" loading="lazy">
+          </div>
+          <div class="body">
+            <div class="work-meta">文旅纪录片 · 文旅</div>
+            <h3>山海之间：小城纪行</h3>
+            <p>用四季更替作为时间轴，记录一座沿海小城的手艺人、渔船与早市，航拍与人物特写交替，呈现目的地真实的日常质感。</p>
+            <div class="card-actions">
+              <button class="mini like-btn" type="button" data-likes="174">♡ 点赞 <span class="like-num">174</span></button>
+              <button class="mini save-btn" type="button">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card work-card" data-tags="消费 短视频">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1441986300917-64674bd600d8?auto=format&fit=crop&w=800&q=80" alt="金果影视为消费品牌拍摄的门店短视频竖版画面" width="800" height="500" loading="lazy">
+          </div>
+          <div class="body">
+            <div class="work-meta">短视频矩阵 · 消费品</div>
+            <h3>十二时辰：连锁门店内容季</h3>
+            <p>一次拍摄日产出二十条竖版素材，按不同平台节奏剪辑成多个版本，帮助品牌在一个季度内保持稳定的内容更新频率。</p>
+            <div class="card-actions">
+              <button class="mini like-btn" type="button" data-likes="83">♡ 点赞 <span class="like-num">83</span></button>
+              <button class="mini save-btn" type="button">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card work-card" data-tags="科技 纪录片">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1581092918056-0c4c3acd3789?auto=format&fit=crop&w=800&q=80" alt="金果影视拍摄的实验室科研人员访谈纪录片画面" width="800" height="500" loading="lazy">
+          </div>
+          <div class="body">
+            <div class="work-meta">人物访谈 · 科技</div>
+            <h3>实验之外的答案</h3>
+            <p>跟拍三位材料研究者的工作日常，用访谈与实验记录交叉的方式，讲清一项技术从论文到量产的漫长过程。</p>
+            <div class="card-actions">
+              <button class="mini like-btn" type="button" data-likes="141">♡ 点赞 <span class="like-num">141</span></button>
+              <button class="mini save-btn" type="button">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card work-card" data-tags="消费 广告片">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1483985988355-763728e1935b?auto=format&fit=crop&w=800&q=80" alt="金果影视拍摄的时尚消费品广告片人物与光影画面" width="800" height="500" loading="lazy">
+          </div>
+          <div class="body">
+            <div class="work-meta">品牌广告 · 消费品</div>
+            <h3>一日之形：服饰品牌年度片</h3>
+            <p>以三位不同职业的女性为主角，用同一件单品的不同穿法呼应品牌的多场景主张，画面以上午、黄昏与夜色的光影变化分层。</p>
+            <div class="card-actions">
+              <button class="mini like-btn" type="button" data-likes="212">♡ 点赞 <span class="like-num">212</span></button>
+              <button class="mini save-btn" type="button">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+      </div>
+
+      <div class="empty-tip" id="emptyTip">没有匹配的作品，试试更换关键词，或点击"全部"重新查看。</div>
+    </div>
+  </section>
+
+  <!-- PROCESS -->
+  <section id="process">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">Workflow</span>
+        <h2>金果影视的四个标准制作阶段</h2>
+        <p>一支商业影片的成败，往往在开机之前就已经决定。金果影视把制作拆成四个可检查的阶段，每个阶段都有明确的交付物与确认节点。</p>
+      </div>
+      <div class="timeline">
+        <article class="step">
+          <h3>需求沟通与方案确认</h3>
+          <p>明确影片用途、目标观众、投放渠道与预算区间，输出创意方向、影片结构与拍摄周期表，双方确认后进入筹备。</p>
+        </article>
+        <article class="step">
+          <h3>脚本分镜与筹备</h3>
+          <p>完成解说或台词脚本、分镜图、拍摄清单、场地勘景与演员试镜，提前锁定设备与人员，把拍摄现场的变量降到最低。</p>
+        </article>
+        <article class="step">
+          <h3>拍摄执行与现场把控</h3>
+          <p>由制片、导演、摄影指导与灯光组共同完成拍摄日执行，重要镜头现场回放确认，确保素材质量达到后期调色的要求。</p>
+        </article>
+        <article class="step">
+          <h3>后期制作与交付验收</h3>
+          <p>粗剪、精剪、调色、动效、混音按顺序推进，提供两轮修改机会，最终交付成片、切条版本与适配各平台的压缩规格文件。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- SPLIT: why us -->
+  <section class="alt-bg">
+    <div class="wrap">
+      <div class="split">
+        <figure>
+          <img src="https://images.unsplash.com/photo-1574717024653-61fd2cf4d44d?auto=format&fit=crop&w=1000&q=80" alt="金果影视后期制作人员在调色台前为品牌影片进行电影调色" width="1000" height="667" loading="lazy">
+        </figure>
+        <div>
+          <span class="eyebrow">Why Jinguo</span>
+          <h2>为什么选择金果影视来做这支影片</h2>
+          <p style="color:var(--ink-2)">影视制作的门槛看似不高，但预算失控、画面质感不稳、沟通反复是最常见的三个问题。金果影视以流程化方式应对：把不确定的内容提前在纸面上解决，把确定的部分交给稳定的团队与设备。</p>
+          <ul class="checklist">
+            <li><span><strong>一家团队负责到底：</strong>策划、拍摄、后期由同一项目经理串联，减少多方扯皮与信息损耗。</span></li>
+            <li><span><strong>自有核心设备：</strong>电影摄影机、镜头组与灯光系统自持，避免临时租赁导致的档期与品质风险。</span></li>
+            <li><span><strong>按场景出方案：</strong>金果影视不做模板化提案，每份脚本都从客户真实的业务场景中生长出来。</span></li>
+            <li><span><strong>交付即能上线：</strong>成片同时提供横版、竖版与方版切条，适配官网、社交平台与大屏播放。</span></li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- INSIGHTS -->
+  <section id="insights">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">Insights</span>
+        <h2>金果影视的行业观察：品牌影像正在发生的四件事</h2>
+        <p>以下是金果影视在近一年项目复盘中的几点总结，供正在筹备影片的品牌负责人参考。</p>
+      </div>
+      <div class="grid-2">
+        <article class="card">
+          <h3>一、企业宣传片正在变短、变具体</h3>
+          <p>过去动辄十分钟的企业介绍片，如今更多被拆解为两到三分钟的版本，并保留大量可独立传播的片段。金果影视在拍摄时会同步设计"可切分"的镜头结构，让同一批素材既能支撑完整形象片，也能直接变成多条短视频。对客户而言，这相当于一次拍摄覆盖多个传播场景。</p>
+          <p>具体到执行层面，我们会提前标注每个关键镜头对应的信息点，避免出现"画面很美但抽不出来"的情况。这种前置设计让后期剪辑的效率明显提升，也让预算利用率更高。</p>
+        </article>
+        <article class="card">
+          <h3>二、真实场景的可信度高于棚拍质感</h3>
+          <p>越来越多的品牌希望影片里出现真实的工厂、门店与员工，而不是纯棚拍的洁净空间。真实场景带来一种难以替代的可信度，观众能够从中判断企业的规模与运作方式。金果影视在进入现场前会做一次完整的勘景，规划机位、光线与动线，确保真实环境也能拍出干净的画面。</p>
+          <p>当然，真实不等于凌乱。我们通常会在保留环境特征的前提下，对色彩、遮挡与声源做适度整理，让画面既接地气，也不失专业观感。</p>
+        </article>
+        <article class="card">
+          <h3>三、声音的质量决定影片的完成度</h3>
+          <p>很多团队把精力集中在画面上，却忽视了声音。实际上，观众对低质量的配音、嘈杂的环境声与突兀的转场音乐格外敏感。金果影视把声音设计放在与调色同等重要的位置，包含现场收音方案、角色化配音选角、音效层次与音乐版权确认。</p>
+          <p>尤其在人物访谈类项目中，清晰的同期声是可信度的基础。我们会为每位受访者配置必要的无线收音设备，并在后期进行降噪与均衡处理，让说话者的语气完整保留下来。</p>
+        </article>
+        <article class="card">
+          <h3>四、交付规格要跟着投放渠道走</h3>
+          <p>同一支影片在官网、社交平台、电梯屏与展会大屏上的呈现要求并不相同，画幅、时长、字幕大小与响度都需要分别处理。金果影视在交付清单中会明确列出每个版本的规格，并附上简单的投放建议说明。</p>
+          <p>这项工作的成本并不高，但能显著减少客户在投放阶段返工的麻烦。我们通常会预留一次规格调整的空间，以应对临时新增的播放场景。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq" class="alt-bg">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">FAQ</span>
+        <h2>关于金果影视与影视制作的常见问题</h2>
+        <p>下面整理了客户在咨询阶段最常提出的问题，点击标题即可展开查看。</p>
+      </div>
+      <div class="faq-list">
+        <details class="faq" open>
+          <summary>拍摄一支企业宣传片大概需要多长时间？</summary>
+          <p>常规规模的企业宣传片，从方案确认到成片交付通常需要四到六周。其中前期策划与脚本约一周，筹备与勘景约一周，拍摄一般一到两天，后期剪辑、调色与包装约两到三周。如果涉及多城市取景或三维动画制作，周期会相应延长，金果影视会在提案阶段给出明确的时间表。</p>
+        </details>
+        <details class="faq">
+          <summary>预算有限时，金果影视会如何调整方案？</summary>
+          <p>我们会优先保障与传播目标最相关的部分，例如核心场景的拍摄质量与关键镜头的完成度，同时压缩非必要的航拍、复杂特效或多场景铺陈。金果影视的做法是先确定"必须拍到的内容"，再根据剩余预算决定表现手法，而不是简单砍掉环节导致成片质量下降。</p>
+        </details>
+        <details class="faq">
+          <summary>是否可以在已有素材的基础上做剪辑和后期？</summary>
+          <p>可以。金果影视经常承接企业自有素材的后期整理项目，包括素材筛选、粗剪精剪、调色统一、字幕包装与配音制作。我们会先对素材进行评估，判断是否具备成片条件，并说明哪些内容适合补充补拍，再给出对应的后期方案与报价。</p>
+        </details>
+        <details class="faq">
+          <summary>影片的版权与素材归属如何约定？</summary>
+          <p>成片的使用权与源素材归属会在合同中明确约定。金果影视通常将成片版权完整交付给客户，用于自有渠道传播；涉及第三方音乐、字体与影像素材的部分，我们会提供相应的授权说明。若客户计划进行大规模商业投放，我们会提前确认授权范围以免后续纠纷。</p>
+        </details>
+        <details class="faq">
+          <summary>金果影视能提供几轮修改？</summary>
+          <p>标准流程包含粗剪与精剪两个阶段的修改机会，共两轮。修改意见以集中反馈为佳，便于剪辑师一次处理到位。若在成片确认后需要调整结构或重新拍摄，则属于新增工作量，双方会另行确认范围与费用。</p>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section id="contact">
+    <div class="wrap">
+      <div class="contact-wrap">
+        <div>
+          <span class="eyebrow" style="color:#ffd166">Contact</span>
+          <h2>和金果影视聊聊你的下一支影片</h2>
+          <p>无论你只有一个模糊的想法，还是已经准备好完整的拍摄计划，都可以先与金果影视的制片顾问沟通一次。我们会在两个工作日内给出初步的方向建议与预算区间参考。</p>
+          <ul class="contact-info">
+            <li><b>咨询电话：</b>400-826-1313（工作日 9:00–18:30）</li>
+            <li><b>商务邮箱：</b>hello@jinguoyingshi.example</li>
+            <li><b>制作中心：</b>上海市静安区影像创意园区 B 座 5 层</li>
+            <li><b>服务范围：</b>全国范围内提供拍摄与后期服务，支持跨城执行</li>
+          </ul>
+        </div>
+        <div class="form-card">
+          <form id="contactForm" novalidate>
+            <label for="cName">您的称呼</label>
+            <input id="cName" name="name" type="text" placeholder="如：王先生" required>
+            <label for="cContact">联系方式</label>
+            <input id="cContact" name="contact" type="text" placeholder="手机号或邮箱" required>
+            <label for="cType">项目类型</label>
+            <select id="cType" name="type">
+              <option>企业宣传片</option>
+              <option>商业广告片</option>
+              <option>纪录片 / 人物访谈</option>
+              <option>产品影像与三维演示</option>
+              <option>短视频矩阵</option>
+              <option>影视后期制作</option>
+            </select>
+            <label for="cMsg">项目简述</label>
+            <textarea id="cMsg" name="message" placeholder="简单描述影片用途、期望时长与大致预算区间"></textarea>
+            <button class="btn btn-primary" type="submit">提交需求</button>
+            <p class="form-msg" id="formMsg" role="status" aria-live="polite"></p>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="footer-grid">
+    <div class="footer-brand">
+      <div class="logo"><span class="dot" aria-hidden="true"></span>金果影视</div>
+      <p>金果影视专注品牌影像与商业视频制作，以电影级的标准服务每一次品牌表达，让好故事被更多人看见。</p>
+    </div>
+    <div>
+      <h3>影视服务</h3>
+      <ul>
+        <li><a href="#services">企业宣传片制作</a></li>
+        <li><a href="#services">商业广告片拍摄</a></li>
+        <li><a href="#services">纪录片与访谈</a></li>
+        <li><a href="#services">影视后期与调色</a></li>
+      </ul>
+    </div>
+    <div>
+      <h3>快速导航</h3>
+      <ul>
+        <li><a href="#about">关于金果影视</a></li>
+        <li><a href="#works">精选作品</a></li>
+        <li><a href="#process">制作流程</a></li>
+        <li><a href="#faq">常见问题</a></li>
+      </ul>
+    </div>
+    <div>
+      <h3>联系我们</h3>
+      <ul>
+        <li><a href="#contact">预约提案沟通</a></li>
+        <li><a href="mailto:hello@jinguoyingshi.example">商务邮箱</a></li>
+        <li><a href="#top">返回页面顶部</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <span>© 2026 金果影视 版权所有</span>
+    <span>品牌影像 · 商业视频 · 影视后期</span>
+  </div>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal-mask" id="briefModal" role="dialog" aria-modal="true" aria-labelledby="briefTitle">
+  <div class="modal">
+    <h3 id="briefTitle">预约金果影视提案沟通</h3>
+    <p>留下你的项目信息，金果影视的制片顾问会在两个工作日内与你联系，并提供初步的创意方向与预算区间参考。</p>
+    <p><strong>提示：</strong>你也可以直接复制本页链接，转发给需要对接影视制作资源的同事，或通过页面底部的咨询表单提交需求。</p>
+    <div class="modal-actions">
+      <button class="btn btn-ghost" type="button" data-close-modal style="color:var(--ink-2);border-color:var(--line);background:#fff">稍后再说</button>
+      <button class="btn btn-primary" type="button" data-copy-link>复制页面链接</button>
+      <button class="btn btn-primary" type="button" data-close-modal data-scroll="#contact">前往表单</button>
+    </div>
+  </div>
+</div>
+
+<div class="modal-mask" id="reportModal" role="dialog" aria-modal="true" aria-labelledby="reportTitle">
+  <div class="modal">
+    <h3 id="reportTitle">反馈已收到</h3>
+    <p>感谢你的反馈。金果影视会对相关作品信息进行核实，如涉及内容标注不准确的情况，我们会及时更新页面。</p>
+    <div class="modal-actions">
+      <button class="btn btn-primary" type="button" data-close-modal>我知道了</button>
+    </div>
+  </div>
+</div>
+
+<button class="back-top" id="backTop" type="button" aria-label="回到顶部">↑</button>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "name": "金果影视",
+  "alternateName": "Jinguo Film & Television",
+  "url": "https://www.jinguoyingshi.example/",
+  "description": "金果影视是一家专注品牌影像与商业视频制作的影视公司，提供企业宣传片、广告片、纪录片、产品影像与影视后期服务。",
+  "foundingDate": "2013",
+  "email": "hello@jinguoyingshi.example",
+  "telephone": "400-826-1313",
+  "address": {
+    "@type": "PostalAddress",
+    "addressCountry": "CN",
+    "addressLocality": "上海市",
+    "addressRegion": "静安区",
+    "streetAddress": "影像创意园区 B 座 5 层"
+  },
+  "areaServed": "CN",
+  "knowsAbout": ["影视制作", "影视后期", "品牌影像", "企业宣传片", "广告片拍摄", "纪录片制作"],
+  "sameAs": ["https://www.jinguoyingshi.example/works"]
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "金果影视",
+  "url": "https://www.jinguoyingshi.example/",
+  "inLanguage": "zh-CN",
+  "potentialAction": {
+    "@type": "SearchAction",
+    "target": "https://www.jinguoyingshi.example/?q={search_term_string}",
+    "query-input": "required name=search_term_string"
+  }
+}
+</script>
+
+<script>
+(function(){
+  "use strict";
+
+  /* ---------- 移动端导航折叠 ---------- */
+  var navToggle = document.getElementById('navToggle');
+  var nav = document.getElementById('primaryNav');
+  navToggle.addEventListener('click', function(){
+    var open = nav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    navToggle.textContent = open ? '✕ 关闭' : '☰ 菜单';
+  });
+  nav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && window.innerWidth <= 768){
+      nav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+      navToggle.textContent = '☰ 菜单';
+    }
+  });
+
+  /* ---------- 导航高亮 ---------- */
+  var navLinks = Array.prototype.slice.call(nav.querySelectorAll('a'));
+  var sections = navLinks.map(function(a){
+    return document.querySelector(a.getAttribute('href'));
+  }).filter(Boolean);
+  if('IntersectionObserver' in window){
+    var io = new IntersectionObserver(function(entries){
+      entries.forEach(function(en){
+        if(en.isIntersecting){
+          var id = en.target.id;
+          navLinks.forEach(function(a){
+            a.classList.toggle('active', a.getAttribute('href') === '#' + id);
+          });
+        }
+      });
+    }, {rootMargin:'-45% 0px -50% 0px'});
+    sections.forEach(function(s){ io.observe(s); });
+  }
+
+  /* ---------- Toast ---------- */
+  var toast = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  /* ---------- 作品筛选（标签 + 搜索） ---------- */
+  var workGrid = document.getElementById('workGrid');
+  var workCards = Array.prototype.slice.call(workGrid.querySelectorAll('.work-card'));
+  var chips = Array.prototype.slice.call(document.querySelectorAll('.chip'));
+  var searchInput = document.getElementById('workSearch');
+  var filterCount = document.getElementById('filterCount');
+  var emptyTip = document.getElementById('emptyTip');
+  var activeFilter = 'all';
+
+  function applyFilter(){
+    var kw = (searchInput.value || '').trim().toLowerCase();
+    var shown = 0;
+    workCards.forEach(function(card){
+      var tags = card.getAttribute('data-tags') || '';
+      var text = card.textContent.toLowerCase();
+      var matchTag = (activeFilter === 'all') || tags.indexOf(activeFilter) !== -1;
+      var matchKw = (!kw) || text.indexOf(kw) !== -1 || tags.toLowerCase().indexOf(kw) !== -1;
+      var ok = matchTag && matchKw;
+      card.style.display = ok ? '' : 'none';
+      if(ok) shown++;
+    });
+    filterCount.textContent = '共 ' + shown + ' 个作品';
+    emptyTip.classList.toggle('show', shown === 0);
+  }
+
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.setAttribute('aria-pressed','false'); });
+      chip.setAttribute('aria-pressed','true');
+      activeFilter = chip.getAttribute('data-filter');
+      applyFilter();
+    });
+  });
+  searchInput.addEventListener('input', applyFilter);
+
+  /* ---------- 点赞 ---------- */
+  Array.prototype.forEach.call(document.querySelectorAll('.like-btn'), function(btn){
+    btn.addEventListener('click', function(){
+      var numEl = btn.querySelector('.like-num');
+      var n = parseInt(numEl.textContent, 10);
+      var liked = btn.classList.toggle('liked');
+      numEl.textContent = liked ? (n + 1) : (n - 1);
+      btn.firstChild.nodeValue = liked ? '♥ 已赞 ' : '♡ 点赞 ';
+    });
+  });
+
+  /* ---------- 收藏 ---------- */
+  Array.prototype.forEach.call(document.querySelectorAll('.save-btn'), function(btn){
+    btn.addEventListener('click', function(){
+      var saved = btn.classList.toggle('saved');
+      btn.textContent = saved ? '★ 已收藏' : '☆ 收藏';
+      showToast(saved ? '已加入收藏夹，可稍后在咨询时告知我们' : '已取消收藏');
+    });
+  });
+
+  /* ---------- 弹窗 ---------- */
+  var briefModal = document.getElementById('briefModal');
+  var reportModal = document.getElementById('reportModal');
+
+  function openModal(m){
+    m.classList.add('show');
+    document.body.style.overflow = 'hidden';
+    var focusEl = m.querySelector('button');
+    if(focusEl) focusEl.focus();
+  }
+  function closeModals(){
+    [briefModal, reportModal].forEach(function(m){ m.classList.remove('show'); });
+    document.body.style.overflow = '';
+  }
+  Array.prototype.forEach.call(document.querySelectorAll('[data-open-modal]'), function(b){
+    b.addEventListener('click', function(){ openModal(briefModal); });
+  });
+  Array.prototype.forEach.call(document.querySelectorAll('[data-close-modal]'), function(b){
+    b.addEventListener('click', function(){
+      var target = b.getAttribute('data-scroll');
+      closeModals();
+      if(target){
+        var el = document.querySelector(target);
+        if(el) el.scrollIntoView({behavior:'smooth'});
+      }
+    });
+  });
+  Array.prototype.forEach.call(document.querySelectorAll('.modal-mask'), function(mask){
+    mask.addEventListener('click', function(e){
+      if(e.target === mask) closeModals();
+    });
+  });
+  document.addEventListener('keydown', function(e){
+    if(e.key === 'Escape') closeModals();
+  });
+
+  /* ---------- 复制链接 ---------- */
+  Array.prototype.forEach.call(document.querySelectorAll('[data-copy-link]'), function(btn){
+    btn.addEventListener('click', function(){
+      var url = window.location.href;
+      if(navigator.clipboard && navigator.clipboard.writeText){
+        navigator.clipboard.writeText(url).then(function(){
+          showToast('页面链接已复制，可直接分享给同事');
+        }).catch(function(){ fallbackCopy(url); });
+      } else {
+        fallbackCopy(url);
+      }
+    });
+  });
+  function fallbackCopy(text){
+    var ta = document.createElement('textarea');
+    ta.value = text;
+    ta.style.position = 'fixed';
+    ta.style.opacity = '0';
+    document.body.appendChild(ta);
+    ta.select();
+    try{ document.execCommand('copy'); showToast('页面链接已复制'); }
+    catch(err){ showToast('复制失败，请手动复制地址栏链接'); }
+    document.body.removeChild(ta);
+  }
+
+  /* ---------- 表单 ---------- */
+  var form = document.getElementById('contactForm');
+  var formMsg = document.getElementById('formMsg');
+  form.addEventListener('submit', function(e){
+    e.preventDefault();
+    var name = document.getElementById('cName').value.trim();
+    var contact = document.getElementById('cContact').value.trim();
+    if(!name || !contact){
+      formMsg.style.color = '#ffb4a2';
+      formMsg.textContent = '请先填写称呼与联系方式，方便金果影视制片顾问回访。';
+      return;
+    }
+    formMsg.style.color = '#9ff0c2';
+    formMsg.textContent = '提交成功，感谢！金果影视将在两个工作日内与 ' + name + ' 联系。';
+    showToast('需求已提交，我们会尽快联系你');
+    form.reset();
+  });
+
+  /* ---------- 回到顶部 ---------- */
+  var backTop = document.getElementById('backTop');
+  window.addEventListener('scroll', function(){
+    backTop.classList.toggle('show', window.scrollY > 520);
+  }, {passive:true});
+  backTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+
+  /* ---------- 初始状态 ---------- */
+  applyFilter();
+})();
+</script>
+</body>
+</html>
